@@ -1,0 +1,13 @@
+# cPanel > Git Version Control > Manage > Pull or Deploy:
+#   "Update from Remote", then "Deploy HEAD Commit".
+# This file lives at the root of the `deploy` branch (the built site), which the
+# GitHub Action publishes from dist/. It copies the built files into the domain's
+# document root. Check both paths below against cPanel before the first deploy.
+deployment:
+  tasks:
+    - export REPO=/home/theasse1/repositories/portfolio
+    - export DEPLOYPATH=/home/theasse1/muhammadbilalashfaq.online
+    - /bin/mkdir -p $DEPLOYPATH
+    # Old hashed bundles are removed so the folder doesn't fill up with stale files.
+    - /bin/rm -rf $DEPLOYPATH/assets
+    - /bin/cp -R $REPO/assets $REPO/index.html $REPO/favicon.svg $REPO/Muhammad-Bilal-Ashfaq-Resume.pdf $REPO/.htaccess $DEPLOYPATH/
