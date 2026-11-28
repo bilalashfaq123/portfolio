@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Muhammad Bilal Ashfaq - Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Alegreya', Georgia, serif; color: #111; font-size: 10.6pt; line-height: 1.32; }
+  header { background: #000; color: #fff; text-align: center; padding: 26px 40px 22px; }
+  header h1 { margin: 0; font-size: 25pt; letter-spacing: .2px; }
+  header .title { font-style: italic; font-size: 14pt; margin: 4px 0 10px; }
+  header .contact { font-size: 10pt; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+  header a { color: #fff; text-decoration: none; }
+  main { padding: 14px 48px 0; }
+  h2 { font-size: 12.5pt; letter-spacing: .6px; margin: 13px 0 6px; padding-bottom: 2px; border-bottom: 2px solid #000; text-transform: uppercase; }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin-bottom: 1.5px; }
+  .skills p { margin-bottom: 3px; }
+  .item { margin-bottom: 8px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 16px; }
+  .row .left { flex: 1; }
+  .row .right { text-align: right; white-space: nowrap; font-size: 10pt; }
+  .role { font-weight: 700; }
+  .org { font-style: italic; }
+  .org a { color: inherit; text-decoration: none; }
+  .page-break { break-before: page; height: 18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Muhammad Bilal Ashfaq</h1>
+  <div class="title">Senior Software Engineer, C++</div>
+  <div class="contact">
+    <a href="mailto:mbilalashfaq22@gmail.com">mbilalashfaq22@gmail.com</a>
+    <a href="tel:+923162162334">+92 316 2162334</a>
+    <a href="https://www.linkedin.com/in/muhammadbilalashfaq/">linkedin.com/in/muhammadbilalashfaq</a>
+    <a href="https://muhammadbilalashfaq.online">muhammadbilalashfaq.online</a>
+  </div>
+</header>
+<main>
+  <h2>Professional summary</h2>
+  <p>Senior C++ engineer with 5+ years of experience building low-latency, high-throughput backend systems for fintech. Architected a multithreaded payment pipeline that processes 200+ transactions per second, and developed Node.js native addons (N-API) that expose C++ code to JavaScript. Experienced in ISO 8583 and ISO 20022 messaging, performance and memory analysis with GDB and Valgrind, and production observability on Kubernetes. Builds web applications in React and TypeScript and mentors junior engineers through code review.</p>
+
+  <h2>Technical skills</h2>
+  <div class="skills">
+    <p><b>Languages:</b> C++17/20 (STL, Boost), TypeScript, JavaScript (Node.js), SQL</p>
+    <p><b>Interop and web:</b> Node.js native addons (N-API, node-addon-api), React</p>
+    <p><b>Systems programming:</b> Multithreading, socket programming, Linux system programming, memory management</p>
+    <p><b>Debugging and profiling:</b> GDB, Valgrind, heaptrack, core-dump analysis, Wireshark</p>
+    <p><b>Protocols:</b> ISO 8583/87, ISO 20022, TSYS Online, RAAST, TCP/IP</p>
+    <p><b>Infrastructure:</b> Docker, Kubernetes, Redis Streams, Prometheus, Grafana, Jaeger, Azure AD, CI/CD</p>
+    <p><b>Databases:</b> Oracle Enterprise (Oracle Wallets), PostgreSQL</p>
+  </div>
+
+  <h2>Professional experience</h2>
+
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Programmer Analyst C/C++</div><div class="org"><a href="https://technomos.ru/">Technomos IT</a></div></div><div class="right">05/2024 – Present</div></div>
+    <ul>
+      <li>Investigate failed card transactions in the TSYS Online system by decoding ISO 8583 messages exchanged over VTS, TCP and Zombie connections.</li>
+      <li>Resolve code-level and compliance issues raised by VISA and Mastercard for multiple banks.</li>
+      <li>Work with bank teams as part of the ServiceDesk group to identify the root cause of financial transaction failures.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Senior Software Engineer C++</div><div class="org"><a href="https://www.tpsworldwide.com/">TPS Worldwide</a></div></div><div class="right">01/2023 – 05/2024<br />Pakistan</div></div>
+    <ul>
+      <li>Architected a real-time payment processing pipeline handling 200+ transactions per second, using Redis Streams and multithreaded C++ consumers.</li>
+      <li>Reduced production incidents by 30% by integrating Prometheus monitoring and adding GDB core-dump analysis to incident reviews.</li>
+      <li>Implemented Blue-Green deployment nodes for SOKIN Money and later IRIS5, recovering the approximately 1% of transactions previously lost during each upgrade cycle.</li>
+      <li>Mentored junior engineers through code reviews and conducted technical interviews for engineering hires.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Software Engineer C++</div><div class="org"><a href="https://www.tpsworldwide.com/">TPS Worldwide</a></div></div><div class="right">09/2021 – 12/2022<br />Pakistan</div></div>
+    <ul>
+      <li>Developed Central Authentication Service (CAS) APIs that allow banks to process real-time payments on RAAST, Pakistan's instant payment system.</li>
+      <li>Strengthened Oracle database security by implementing certificate-based authentication with Oracle Wallets, reducing unauthorized access attempts.</li>
+      <li>Implemented a PostgreSQL connection manager that supported lower-cost deployments and helped TPS acquire new customers.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Associate Software Engineer C++</div><div class="org"><a href="https://www.tpsworldwide.com/">TPS Worldwide</a></div></div><div class="right">03/2021 – 09/2021<br />Karachi</div></div>
+    <ul>
+      <li>Developed B2B and B2C banking APIs in Node.js and C++, using N-API native addons to call C++ code from JavaScript.</li>
+      <li>Developed and enhanced product features in C++.</li>
+      <li>Introduced Agile practices for delivering B2B and B2C banking transaction features.</li>
+    </ul>
+  </div>
+
+  <div class="page-break"></div>
+
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">System Analyst</div><div class="org">AXGuru</div></div><div class="right">11/2020 – 03/2021<br />Pakistan</div></div>
+    <ul>
+      <li>Integrated OData, SOAP and JSON services using Azure Active Directory authentication.</li>
+      <li>Migrated data with Data Entities to a BYOD database while keeping SQL Server Reporting Services (SSRS) reports compatible.</li>
+      <li>Developed warehouse (WHS) mobile application flows using the Warehouse Mobile Devices Portal (WMDP) and Process Guide.</li>
+    </ul>
+  </div>
+
+  <h2>Ventures</h2>
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Co-founder, The Asset Makers</div><div class="org"><a href="https://theassetmakers.com">theassetmakers.com</a> · Construction</div></div><div class="right">Pakistan</div></div>
+    <ul>
+      <li>Construction company, co-founded and co-owned.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">Co-founder, Biya Modest Wear</div><div class="org"><a href="https://biyamodestwear.store">biyamodestwear.store</a> · E-commerce</div></div><div class="right">Pakistan</div></div>
+    <ul>
+      <li>Online abaya retail business, co-founded and co-owned.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="item">
+    <div class="row"><div class="left"><div class="role">BS Computer Science</div><div class="org"><a href="https://www.nu.edu.pk/">National University of Computer and Emerging Sciences (FAST-NUCES)</a></div></div><div class="right">2016 – 2020<br />Pakistan</div></div>
+    <p style="margin-top:3px"><b>Final year project: Promolac</b>, a location-based e-marketing platform</p>
+    <ul>
+      <li>Delivered promotions to users based on their physical location.</li>
+      <li>Implemented geofencing to trigger location-specific discounts when a user entered a defined area.</li>
+      <li>Implemented geotargeting to direct promotions to users in selected locations, improving user engagement.</li>
+    </ul>
+  </div>
+
+  <h2>Certifications</h2>
+  <div class="item">
+    <div class="row"><div class="left"><span class="role">Certified Kubernetes Application Developer (CKAD)</span> <span class="org">(in progress)</span></div></div>
+    <div class="row"><div class="left"><span class="role"><a style="color:inherit;text-decoration:none" href="https://www.coursera.org/account/accomplishments/specialization/certificate/9HLRRS2BCSSB">IBM Data Science</a></span></div><div class="right">04/2020</div></div>
+  </div>
+</main>
+</body>
+</html>

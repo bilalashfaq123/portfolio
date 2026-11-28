@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+*.log
+# Deploy keys never go to GitHub
+Keys/
+# Personal copy of the original resume
+resume/Muhammad-Bilal-original.pdf

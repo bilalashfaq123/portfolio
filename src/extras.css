@@ -1,0 +1,148 @@
+/* Additions on top of base.css for this portfolio's own components. */
+
+/* ISO 8583 decoder */
+.iso-bitmap {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 3px;
+  max-width: 260px;
+}
+.iso-bitmap span {
+  aspect-ratio: 1;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.iso-bitmap span.on {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.iso-bitmap span.changed {
+  background: var(--rust);
+  border-color: var(--rust);
+}
+.iso-bitmap-label {
+  color: var(--muted);
+  font: 8px/1.6 SFMono-Regular, Consolas, Liberation Mono, monospace;
+  letter-spacing: 1px;
+  margin: 8px 0 10px;
+}
+.iso-bitmap-label span {
+  color: var(--ink);
+  letter-spacing: 1.5px;
+  margin-left: 6px;
+}
+.iso-table {
+  border-collapse: collapse;
+  font: 9px/1.5 SFMono-Regular, Consolas, Liberation Mono, monospace;
+  width: 100%;
+}
+.iso-table tr {
+  border-bottom: 1px solid var(--line);
+  transition: background 0.25s;
+}
+.iso-table th,
+.iso-table td {
+  padding: 5px 6px 5px 0;
+  text-align: left;
+  vertical-align: top;
+}
+.iso-table th {
+  color: var(--rust);
+  font-weight: 400;
+  white-space: nowrap;
+  width: 44px;
+}
+.iso-table .iso-value {
+  color: var(--ink);
+  white-space: nowrap;
+}
+.iso-table .iso-meaning {
+  color: var(--muted);
+}
+.iso-table tr.changed {
+  background: var(--blue-wash);
+}
+.iso-table tr.changed .iso-value {
+  color: var(--blue);
+}
+
+/* System cards are articles, not links */
+article.project-card {
+  cursor: default;
+}
+.project-source {
+  color: var(--muted);
+}
+
+/* Experience: several roles stacked */
+.sticky-heading {
+  align-self: start;
+  position: sticky;
+  top: 40px;
+}
+.sticky-heading .results {
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.experience-detail .role + .role {
+  border-top: 1px solid var(--line);
+  margin-top: 26px;
+  padding-top: 28px;
+}
+.experience-detail ul {
+  margin: 16px 0 0;
+}
+.experience-title h3 a:hover {
+  color: var(--blue);
+}
+
+/* Credentials */
+.credentials-section {
+  border-top: 1px solid var(--line);
+}
+a.skill-item:hover h3,
+a.skill-item:hover > svg {
+  color: var(--blue);
+}
+.skill-item .credential-note {
+  font: 12px/1.75 Helvetica Neue, Arial, sans-serif;
+  margin-top: 8px;
+  max-width: 420px;
+}
+
+/* Contact direct links */
+.contact-direct {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+@media (max-width: 1150px) {
+  .iso-table .iso-meaning {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .iso-table .iso-meaning {
+    display: table-cell;
+  }
+}
+@media (max-width: 600px) {
+  .sticky-heading {
+    position: static;
+  }
+  .iso-table .iso-meaning {
+    display: none;
+  }
+  .iso-bitmap {
+    max-width: 220px;
+  }
+}
+
+.hero-links {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
